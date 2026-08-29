@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Manufacturing Partnership Proposal — Bryan's Flooring</title>
+<style>
+  :root{
+    --ink:#1c1a17; --charcoal:#26231f; --paper:#f6f1e9; --card:#fffdf9;
+    --wood:#a9631f; --wood-dark:#7e4715; --line:#e3d9c9; --muted:#6b6459;
+    --good:#2f6b3d; --warn:#9a5b12;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:940px;margin:0 auto;padding:0 22px}
+  h1,h2,h3{line-height:1.15;letter-spacing:-.01em}
+  a{color:var(--wood-dark)}
+
+  /* HERO */
+  header.hero{background:linear-gradient(180deg,#211e1a 0%,#2c2823 100%);color:#f4ecdf;padding:64px 0 56px}
+  .eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:#c99a5f;font-weight:700;margin-bottom:18px}
+  header.hero h1{font-size:clamp(28px,4.6vw,44px);font-weight:800;max-width:760px}
+  header.hero p.sub{font-size:clamp(16px,2vw,20px);color:#d8cdba;margin-top:18px;max-width:680px}
+  .cta-row{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;background:var(--wood);color:#fff;text-decoration:none;font-weight:700;
+    padding:14px 24px;border-radius:8px;font-size:15px}
+  .btn.secondary{background:transparent;border:1px solid #5a5148;color:#e7ddcc}
+
+  section{padding:52px 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:26px;font-weight:800;margin-bottom:8px}
+  section .lead{color:var(--muted);margin-bottom:28px;max-width:680px}
+
+  .grid{display:grid;gap:18px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:720px){.g3,.g2{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+  .card h3{font-size:17px;font-weight:800;margin-bottom:8px}
+  .card p{font-size:14.5px;color:#4a453d}
+  .kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--wood-dark);margin-bottom:10px}
+
+  .stat{font-size:34px;font-weight:800;color:var(--ink)}
+  .stat small{display:block;font-size:13px;font-weight:600;color:var(--muted);letter-spacing:0;text-transform:none;margin-top:4px}
+
+  table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:6px}
+  th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line)}
+  th{background:#efe7d9;font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:#5c554a}
+  tr:last-child td{border-bottom:none}
+
+  .fill{background:#fff6e6;border:1px dashed #d9a24e;color:#8a5a12;border-radius:6px;padding:2px 8px;
+    font-size:13px;font-weight:700;display:inline-block}
+  ul.clean{list-style:none;margin-top:10px}
+  ul.clean li{padding:9px 0 9px 26px;position:relative;font-size:15px;border-bottom:1px solid var(--line)}
+  ul.clean li:last-child{border-bottom:none}
+  ul.clean li::before{content:"▪";color:var(--wood);position:absolute;left:6px;top:9px;font-size:15px}
+
+  .wedge{background:#26231f;color:#efe6d6;border-radius:14px;padding:34px}
+  .wedge h2{color:#fff}
+  .wedge .lead{color:#c8bda9}
+  .wedge .card{background:#322d27;border-color:#453e35}
+  .wedge .card h3{color:#e9b877}
+  .wedge .card p{color:#cdc3b2}
+
+  /* APPENDIX */
+  details.appendix{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  details.appendix summary{cursor:pointer;padding:20px 22px;font-weight:800;font-size:16px;background:#efe7d9;list-style:none}
+  details.appendix summary::-webkit-details-marker{display:none}
+  details.appendix summary::before{content:"▸ ";color:var(--wood-dark)}
+  details.appendix[open] summary::before{content:"▾ "}
+  .appendix-body{padding:8px 22px 26px}
+  .appendix-body h3{font-size:16px;margin:22px 0 8px}
+  .appendix-body p,.appendix-body li{font-size:14px;color:#4a453d}
+  .appendix-body ul{margin:8px 0 8px 20px}
+  .src{font-size:12.5px;color:var(--muted);word-break:break-word}
+  .tag{display:inline-block;background:#efe7d9;border-radius:5px;padding:1px 7px;font-size:12px;font-weight:700;color:#6b5a3c;margin-left:6px}
+  footer{padding:34px 0 60px;color:var(--muted);font-size:13px}
+  .disc{background:#fbf6ec;border-left:3px solid var(--warn);padding:12px 16px;font-size:13px;color:#6b5a3c;margin-top:18px;border-radius:0 6px 6px 0}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Manufacturing Partnership Proposal · Prepared for Bryan's Flooring</div>
+    <h1>You've sold Oklahoma City's floors since 1978. Let's put your name on the box.</h1>
+    <p class="sub">A direct-from-manufacturer supply partnership built to beat co-op landed cost on your highest-margin categories — and give Bryan's a store-owned private label you actually control.</p>
+    <div class="cta-row">
+      <a class="btn" href="#next">Start the conversation</a>
+      <a class="btn secondary" href="#wedge">See the opportunity</a>
+    </div>
+  </div>
+</header>
+
+<!-- OFFER -->
+<section id="offer">
+  <div class="wrap">
+    <h2>The offer, in one line</h2>
+    <p class="lead">A regional manufacturing + supply relationship for LVP, tile, and hardwood — priced to land below your current buying-group cost, stocked closer to your two showrooms, and available as a true Bryan's-owned private label.</p>
+    <div class="grid g3">
+      <div class="card"><div class="kicker">Cost</div><h3>Below co-op landed</h3><p>Direct manufacturer pricing that undercuts pooled buying-group cost on spec-matched product — margin that goes back to Bryan's, not the co-op.</p></div>
+      <div class="card"><div class="kicker">Speed</div><h3>Regional fill</h3><p>Stocking positioned for the OKC / Moore metro so tile and LVP land in days, not on a national ship schedule — fewer job delays.</p></div>
+      <div class="card"><div class="kicker">Ownership</div><h3>Your private label</h3><p>Your name on the box. A store-exclusive line only Bryan's sells in this market — differentiation you can't get from a shared national program.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE MANUFACTURE -->
+<section id="what">
+  <div class="wrap">
+    <h2>What we manufacture &amp; supply</h2>
+    <p class="lead">Placeholders below are for Cam to confirm before this goes to Bryan's — accurate product, pricing, and terms are the whole pitch.</p>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Product lines</h3>
+        <p><span class="fill">FILL IN</span> — e.g. LVP/SPC rigid core, engineered hardwood, porcelain/ceramic tile, carpet. List categories and flagship SKUs.</p>
+      </div>
+      <div class="card">
+        <h3>Pricing advantage</h3>
+        <p><span class="fill">FILL IN</span> — target % under their current Abbey Buying Group landed cost, by category. Show the delta on one real LVP spec.</p>
+      </div>
+      <div class="card">
+        <h3>Lead time &amp; stocking</h3>
+        <p><span class="fill">FILL IN</span> — where product ships from, typical fill time to OKC, and minimum order quantities.</p>
+      </div>
+      <div class="card">
+        <h3>Private-label program</h3>
+        <p><span class="fill">FILL IN</span> — MOQ for a Bryan's-branded line, packaging/branding support, and any exclusivity terms for the OKC metro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WE KNOW YOUR BUSINESS -->
+<section id="know">
+  <div class="wrap">
+    <h2>We did our homework on Bryan's</h2>
+    <p class="lead">This isn't a cold blast. Here's what we already know about your operation — and why the fit is real.</p>
+    <div class="grid g3">
+      <div class="card"><div class="stat">1978<small>Serving OKC (per your listings)</small></div></div>
+      <div class="card"><div class="stat">2<small>Showrooms — W. Reno OKC &amp; S. I-35 Moore</small></div></div>
+      <div class="card"><div class="stat">Res + Comm<small>Full residential &amp; commercial divisions (StarNet member)</small></div></div>
+    </div>
+    <ul class="clean">
+      <li><strong>Full-line, full-service:</strong> carpet, hardwood, laminate, LVP, tile &amp; stone — retail showroom plus install. You're not a box store; you sell on selection and service.</li>
+      <li><strong>Commercial muscle:</strong> a StarNet commercial-flooring membership means real project volume with GCs and developers — bigger tickets, tighter lead-time demands.</li>
+      <li><strong>Abbey Carpet &amp; Floor affiliate:</strong> today you buy through the Abbey Buying Group co-op. That's exactly the cost structure a direct manufacturer can improve on.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- THE WEDGE -->
+<section id="wedge">
+  <div class="wrap">
+    <div class="wedge">
+      <h2>Where a manufacturer actually moves your number</h2>
+      <p class="lead">Three specific openings we found — grounded in how Bryan's buys today.</p>
+      <div class="grid g3" style="margin-top:20px">
+        <div class="card"><h3>Beat the co-op on LVP</h3><p>Your LVP leans on premium brand SKUs bought through Abbey. Direct-from-mill LVP below co-op landed cost hits your weakest-bench, highest-margin category.</p></div>
+        <div class="card"><h3>Own your private label</h3><p>Your "exclusive" lines are Abbey's private label — you can't differentiate on them locally. A true store-owned line captures margin the co-op controls today.</p></div>
+        <div class="card"><h3>Cut freight &amp; lead time</h3><p>Buying-group orders ship national. Regional stocking on tile and LVP means faster fill and lower freight across two showrooms running installs.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEXT STEP -->
+<section id="next">
+  <div class="wrap">
+    <h2>Next step</h2>
+    <p class="lead">One 20-minute call. Bring your three highest-volume LVP and tile SKUs — we'll come back with a landed-cost comparison and a private-label proposal specific to Bryan's.</p>
+    <div class="card" style="max-width:520px">
+      <div class="kicker">Contact</div>
+      <h3>Cam Burke</h3>
+      <p style="margin:6px 0">
+        <span class="fill">FILL IN</span> — entity name (Tuff Homes / mfg entity), phone, and email you want on this pitch.<br>
+        Default email: cameron@creativehomespro.com
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- APPENDIX -->
+<section id="appendix">
+  <div class="wrap">
+    <h2>Internal research appendix</h2>
+    <p class="lead">Not for the client version. The raw intel and sources behind the pitch, for Cam's review. Everything unconfirmed is labeled.</p>
+
+    <details class="appendix">
+      <summary>Full research dossier — Bryan's Flooring</summary>
+      <div class="appendix-body">
+
+        <h3>1. Identity</h3>
+        <ul>
+          <li><strong>Brand:</strong> Bryan's Flooring — operated by <strong>BOWE Company, Inc.</strong> (per their own site). <span class="tag">confirmed</span></li>
+          <li><strong>Founded:</strong> "Serving Oklahoma City since 1978" (~47 yrs) per listings; BBB record shows a 2007 LLC formation — likely current entity under a longer-running brand. <span class="tag">1978 = unconfirmed marketing</span></li>
+          <li><strong>Owner:</strong> Not named on site ("locally owned family business"). BBB lists "Robert Smith" on a conflicting record. <span class="tag">unconfirmed</span></li>
+          <li><strong>Locations:</strong> 3935 W. Reno Ave, OKC 73107 — (405) 634-4136 · 2750 S. I-35 Service Rd, Moore 73160 — (405) 241-9977. <span class="tag">confirmed</span></li>
+          <li><strong>Email:</strong> info@bryansflooring.com · <strong>Web:</strong> bryansflooring.com · FB /bryansflooring · IG @bryansflooring</li>
+          <li><strong>Affiliations:</strong> Abbey Carpet &amp; Floor dealer + Abbey Buying Group; StarNet commercial flooring member; Marazzi dealer. <span class="tag">confirmed</span></li>
+        </ul>
+
+        <h3>2. What they do</h3>
+        <p>Carpet, hardwood, laminate, vinyl/LVP, ceramic &amp; porcelain tile, natural stone, area rugs. Both retail (2 showrooms) and installation. Separate Residential and Commercial divisions — commercial contractor serving GCs/developers.</p>
+
+        <h3>3. Service area</h3>
+        <p>South OKC metro core: Oklahoma City, Moore, Bethany, Del City, Midwest City, Warr Acres, Newcastle, Wheatland, Tinker AFB, Valley Brook + others. Houzz also shows Norman/Yukon (unconfirmed). Edmond notably not listed — footprint skews south metro.</p>
+
+        <h3>4. Size signals</h3>
+        <ul>
+          <li>2 full showrooms; residential + commercial divisions; install crews.</li>
+          <li>Employees: ZoomInfo ~32 vs. Manta ~8 — conflicting. Weighted estimate ~15–32, midpoint ~20–25. <span class="tag">estimate</span></li>
+          <li>Markets itself as "OKC's largest selection" — showroom-led model.</li>
+        </ul>
+
+        <h3>5. Reputation</h3>
+        <table>
+          <tr><th>Platform</th><th>Rating</th><th>Count</th></tr>
+          <tr><td>Google (via Birdeye)</td><td>4.3★</td><td>37</td></tr>
+          <tr><td>Facebook</td><td>4.3★ / 92% rec</td><td>11</td></tr>
+          <tr><td>Yelp</td><td>1.5★ <span class="tag">unconfirmed (403)</span></td><td>6</td></tr>
+          <tr><td>Angi</td><td>2.5★</td><td>n/a</td></tr>
+          <tr><td>BBB</td><td>B−, not accredited</td><td>1 unanswered complaint</td></tr>
+        </table>
+        <p style="margin-top:12px"><strong>Praise:</strong> beautiful floors, competitive pricing, quick install, clean finish. <strong>Complaints:</strong> messy jobsites (blades left behind), inattentive in-store service, staff product knowledge, return friction. Low lifetime review volume (~54 total) for a decades-old operator — they don't systematically chase reviews, so counts understate real job volume.</p>
+
+        <h3>6. Revenue estimate <span class="tag">ESTIMATE — not verified</span></h3>
+        <p><strong>Method A (per-employee):</strong> flooring retail/contract ~$150k–$300k rev/employee. 15×$150k = $2.25M · 23×$225k = ~$5.2M · 32×$300k = $9.6M.</p>
+        <p><strong>Method B (throughput):</strong> 2 showrooms + commercial ≈ 300–800 jobs/yr × $4k–$8k blended ticket = ~$1.2M–$6.4M.</p>
+        <p><strong>Third-party cross-check:</strong> Manta lists ~$13M (auto-generated, likely inflated — treat as high ceiling).</p>
+        <p style="background:#efe7d9;padding:12px 14px;border-radius:8px;margin-top:8px"><strong>Defensible range: ~$3M–$8M annual, midpoint ~$5M.</strong> Biggest swing factor is the unresolved 8-vs-32 headcount.</p>
+
+        <h3>7. Sourcing signals (the pitch fuel)</h3>
+        <ul>
+          <li><strong>Buys through the Abbey Buying Group</strong> — ~800-member national co-op. Pricing is co-op distributor, not direct-from-mill. <span class="tag">confirmed</span></li>
+          <li><strong>Carpet:</strong> Mohawk, Shaw, Karastan, Anderson Tuftex, Masland, Fabrica, Stanton, Milliken + Abbey private label (Alexander Smith, Infinity, Pet Defense).</li>
+          <li><strong>Hardwood/Laminate:</strong> Shaw, Mohawk + Abbey private label.</li>
+          <li><strong>LVP:</strong> COREtec, Karndean (thin bench — key opening). <strong>Tile:</strong> Daltile, Marazzi, American Olean.</li>
+          <li><strong>Key insight:</strong> their "exclusive" lines are Abbey's private label — Bryan's doesn't own them and can't differentiate locally. A true store-owned private label is the wedge.</li>
+        </ul>
+
+        <h3>Sources</h3>
+        <p class="src">
+          bryansflooring.com · oklahomacity.buyabbey.com · oklahomacity.abbeycarpet.com/carpet/carpet-brands.aspx · moore.abbeycarpet.com/hardwood/hardwood-brands.aspx · locations.marazziusa.com/ok/oklahoma-city/10639 · members.starnetflooring.com (OKC listing) · reviews.birdeye.com/bryans-flooring-166383073183920 · bbb.org (Bryan's Flooring OKC profile) · yelp.com/biz/bryans-flooring-oklahoma-city · angi.com (Bryan's Flooring reviews) · houzz.com (Bryan's Flooring) · zoominfo.com/c/bryans-flooring · manta.com/c/mmj92mc/bryan-s-flooring · dnb.com (Bryan's Flooring LLC)
+        </p>
+
+        <div class="disc"><strong>Confidence:</strong> Identity/sourcing = high (primary sources). Size/revenue = moderate (conflicting headcount). Owner name &amp; founding year = low/unconfirmed. Revenue is a modeled estimate, not a fact — do not present it to Bryan's as their number.</div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Prepared by Cam Burke · Manufacturing partnership proposal for Bryan's Flooring (OKC).<br>
+    Research compiled from free public sources, Aug 2026. Revenue and size figures are estimates for internal use.
+  </div>
+</footer>
+
+</body>
+</html>
